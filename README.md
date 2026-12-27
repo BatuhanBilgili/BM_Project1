@@ -20,13 +20,6 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-Site http://127.0.0.1:8000 adresinde açılır. Tahminler repoda hazır geldiği için API anahtarı gerekmez.
-
-Tahminleri yeniden üretmek için football-data.org'dan aldığın anahtarla:
-
-```bash
-FOOTBALL_DATA_API_KEY=anahtarin python predict.py
-```
 
 ## Klasörler
 
